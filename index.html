@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TransJet Cargo Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span>TransJet Cargo</span>
+      </div>
+      
+      <nav class="nav-menu">
+        <div class="nav-item active">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="3" width="7" height="7" stroke="currentColor" stroke-width="2"/>
+            <rect x="14" y="3" width="7" height="7" stroke="currentColor" stroke-width="2"/>
+            <rect x="14" y="14" width="7" height="7" stroke="currentColor" stroke-width="2"/>
+            <rect x="3" y="14" width="7" height="7" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          Dashboard
+        </div>
+        <div class="nav-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2"/>
+            <path d="21 21L16.65 16.65" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          Lane Search
+        </div>
+        <div class="nav-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2"/>
+            <path d="21 21L16.65 16.65" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          Search & Profile
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-left">
+          <h1>Dashboard</h1>
+          <div class="search-bar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+              <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2"/>
+              <path d="21 21L16.65 16.65" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            <input type="text" placeholder="Search">
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="notifications">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" stroke="currentColor" stroke-width="2"/>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="user-avatar">
+            <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=2" alt="User Avatar" width="32" height="32">
+          </div>
+        </div>
+      </header>
+
+      <!-- Company Info Section -->
+      <section class="company-info">
+        <div class="company-header">
+          <div class="company-details">
+            <div class="rating">
+              <div class="stars">
+                <span class="star filled">★</span>
+                <span class="star filled">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+              </div>
+              <span class="rating-text">Overall Rating</span>
+            </div>
+            <div class="optimization">
+              <div class="optimization-bar">
+                <div class="optimization-fill" style="width: 25%"></div>
+              </div>
+              <span>Optimization Score</span>
+              <span class="percentage">25%</span>
+            </div>
+            <div class="company-name">
+              <h2>SAK3N CORP</h2>
+              <span class="status-badge">Good Faith</span>
+              <p>DOT Name: SAKJN BLACKLINE</p>
+            </div>
+            <div class="company-ids">
+              <div class="id-item">
+                <span class="label">MC:</span>
+                <span class="value">1393503</span>
+              </div>
+              <div class="id-item">
+                <span class="label">DOT:</span>
+                <span class="value">1393503</span>
+              </div>
+              <div class="id-item">
+                <span class="label">SCAC:</span>
+                <span class="value">ALRW</span>
+              </div>
+            </div>
+            <div class="address">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2"/>
+                <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              <span>1609 Alicia Pkwy, Aliso Viejo, CA</span>
+            </div>
+            <div class="phone">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              <span>(800) 555-1785</span>
+            </div>
+            <div class="email">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2"/>
+                <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              <span>info@sak3ncorp-logistics.com</span>
+            </div>
+			<div class="action-buttons">
+            <button class="btn-secondary">Suggest an Edit</button>
+            <button class="btn-primary">Connect</button>
+          </div>
+          </div>
+          
+        </div>
+<div class="right-part">
+        <div class="status-indicators">
+          <div class="status-item">
+            <span class="label">OTR & Drayage</span>
+            <span class="value">Industry Standard</span>
+          </div>
+          <div class="status-item">
+            <span class="label">Observed Equipment (Last 6 MOS)</span>
+          </div>
+        </div>
+
+        <div class="metrics">
+          <div class="metric">
+            <span class="number">05</span>
+            <span class="label">Loads</span>
+          </div>
+          <div class="metric">
+            <span class="number">01</span>
+            <span class="label">Drivers</span>
+          </div>
+          <div class="metric">
+            <span class="number">13</span>
+            <span class="label">Power Units</span>
+          </div>
+          <div class="metric">
+            <span class="number">10</span>
+            <span class="label">Trailers</span>
+          </div>
+          <div class="metric">
+            <span class="number">08</span>
+            <span class="label">Drivers</span>
+          </div>
+        </div>
+
+        <div class="status-badges">
+          <div class="badge-group">
+            <span class="label">Common</span>
+            <span class="badge common">24 MOS</span>
+          </div>
+          <div class="badge-group">
+            <span class="label">Contract</span>
+            <span class="badge contract">No Contract</span>
+          </div>
+          <div class="badge-group">
+            <span class="label">Broker</span>
+            <span class="badge broker">No Brokerage</span>
+          </div>
+          <div class="badge-group">
+            <span class="label">DOT Status</span>
+            <span class="badge dot-status">Active</span>
+          </div>
+        </div>
+		</div>
+      </section>
+
+      <!-- Tabs Navigation -->
+      <nav class="tabs">
+        <div class="tab active">Overview</div>
+        <div class="tab">Contact</div>
+        <div class="tab">Risk Assessment</div>
+        <div class="tab">Associations</div>
+        <div class="tab">3rd Party Integration</div>
+        <div class="tab">Insurance</div>
+        <div class="tab">History</div>
+        <div class="tab">VIN</div>
+        <div class="tab">Documents</div>
+      </nav>
+
+      <!-- Assessment Section -->
+      <section class="assessment">
+        <div class="section-header">
+          <h3>Assessment</h3>
+          <div class="status-info">
+            <span>ELD Status Considered</span>
+            <span class="timestamp">Updated 68 min ago</span>
+          </div>
+        </div>
+
+        <div class="assessment-grid">
+          <div class="assessment-category">
+            <h4>Operation Classification</h4>
+            <div class="classification-items">
+              <span class="classification-item">Auth. for Hire</span>
+              <span class="classification-item">Private Property</span>
+              <span class="classification-item">Exempt</span>
+              <span class="classification-item">Local Only</span>
+            </div>
+          </div>
+          <div class="assessment-category">
+            <h4>Cargo Carried</h4>
+            <div class="classification-items">
+              <span class="classification-item">General Freight</span>
+              <span class="classification-item">Fresh Produce</span>
+              <span class="classification-item">Intermodal Cont.</span>
+              <span class="classification-item">Beverages</span>
+              <span class="classification-item">Paper Products</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Insights Section -->
+      <section class="insights">
+        <div class="section-header">
+          <h3>Insights</h3>
+          <div class="insights-meta">
+            <span>2298535 2295831 7664</span>
+            <span>11 Total Insights Discovered</span>
+          </div>
+        </div>
+
+        <div class="insights-grid">
+          <div class="insight-card">
+            <h4>Operation Insight</h4>
+            <div class="insight-item">
+              <span class="insight-text">Equipment has been on Standard Auto</span>
+              <span class="insight-badge">1</span>
+            </div>
+            <div class="insight-item">
+              <span class="insight-text">No Claims Digital Insights</span>
+              <span class="insight-badge">1</span>
+            </div>
+            <div class="insight-item">
+              <span class="insight-text">Possible Inactive Claims Data</span>
+              <span class="insight-badge">1</span>
+            </div>
+          </div>
+
+          <div class="insight-card">
+            <h4>Association Insight</h4>
+            <div class="insight-item">
+              <span class="insight-text">Related Parties</span>
+              <span class="insight-badge">1</span>
+            </div>
+            <div class="insight-item">
+              <span class="insight-text">Related Brokers</span>
+              <span class="insight-badge">1</span>
+            </div>
+            <div class="insight-item">
+              <span class="insight-text">Associated Shippers & Brokers</span>
+              <span class="insight-badge">1</span>
+            </div>
+          </div>
+
+          <div class="insight-card">
+            <h4>Location Insight</h4>
+            <div class="insight-item">
+              <span class="insight-text">World Authority Status Analysis</span>
+              <span class="insight-badge">1</span>
+            </div>
+            <div class="insight-item">
+              <span class="insight-text">World Authority Status</span>
+              <span class="insight-badge">1</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Equipment List -->
+        <div class="equipment-section">
+          <div class="equipment-header">
+            <div class="equipment-stats">
+              <div class="stat-item">
+                <span class="stat-number">10</span>
+                <span class="stat-label">Power Units</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">0</span>
+                <span class="stat-label">Drivers</span>
+              </div>
+            </div>
+            <div class="equipment-info">
+              <span>Arco Logistics LLC</span>
+              <span>Vehicle 1949</span>
+              <span>Equipment Type</span>
+            </div>
+          </div>
+
+          <div class="class-indicator">
+            <h4>Class 3</h4>
+            <div class="class-dots">
+              <span class="dot filled"></span>
+              <span class="dot filled"></span>
+              <span class="dot filled"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <span class="class-label">Largest Vehicle Class</span>
+          </div>
+
+          <div class="equipment-list">
+            <div class="equipment-row">
+              <span>Class 1</span>
+              <span>0</span>
+            </div>
+            <div class="equipment-row">
+              <span>Class 2</span>
+              <span>0</span>
+            </div>
+            <div class="equipment-row">
+              <span>Class 3</span>
+              <span>10</span>
+            </div>
+            <div class="equipment-row">
+              <span>Class 4</span>
+              <span>0</span>
+            </div>
+            <div class="equipment-row">
+              <span>Class 5</span>
+              <span>0</span>
+            </div>
+            <div class="equipment-row">
+              <span>Class 6</span>
+              <span>0</span>
+            </div>
+            <div class="equipment-row">
+              <span>Class 7</span>
+              <span>0</span>
+            </div>
+            <div class="equipment-row">
+              <span>Class 8</span>
+              <span>0</span>
+            </div>
+            <div class="equipment-row">
+              <span>Class 9</span>
+              <span>0</span>
+            </div>
+            <div class="equipment-row">
+              <span>Class 10</span>
+              <span>0</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Network Section -->
+      <section class="network">
+        <div class="section-header">
+          <h3>Network</h3>
+          <div class="network-actions">
+            <button class="btn-primary">USA</button>
+            <button class="btn-secondary">Canada</button>
+          </div>
+        </div>
+
+        <div class="network-content">
+          <div class="location-insights">
+            <h4>Location Insights</h4>
+            <div class="map-container">
+              <div class="us-map">
+                <div class="map-marker" style="top: 60%; left: 70%;"></div>
+              </div>
+              <div class="map-controls">
+                <button class="zoom-in">+</button>
+                <button class="zoom-out">-</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="inspection-results">
+            <h4>U.S. Inspection Results</h4>
+            <div class="inspection-stats">
+              <div class="stat-row">
+                <span>Total Inspections</span>
+                <span>13</span>
+              </div>
+              <div class="stat-row">
+                <span>Total OOS Inspections</span>
+                <span>13</span>
+              </div>
+            </div>
+
+            <div class="crash-results">
+              <h4>Crash Results</h4>
+              <div class="crash-stats">
+                <div class="crash-row">
+                  <span>Fatal</span>
+                  <span>Injury</span>
+                  <span>Tow</span>
+                  <span>Total</span>
+                </div>
+                <div class="crash-row">
+                  <span>13</span>
+                  <span>13</span>
+                  <span>13</span>
+                  <span>39</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="inspection-details">
+              <h4>Inspections</h4>
+              <div class="inspection-grid">
+                <div class="inspection-col">
+                  <span>Vehicle</span>
+                  <span>Driver</span>
+                  <span>Hazmat</span>
+                  <span>IEP</span>
+                </div>
+                <div class="inspection-col">
+                  <span>07</span>
+                  <span>13</span>
+                  <span>0</span>
+                  <span>0</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="out-of-service">
+              <h4>Out of Service</h4>
+              <div class="oos-grid">
+                <div class="oos-col">
+                  <span>Vehicle</span>
+                  <span>Driver</span>
+                  <span>Hazmat</span>
+                  <span>IEP</span>
+                </div>
+                <div class="oos-col">
+                  <span>0</span>
+                  <span>0</span>
+                  <span>0</span>
+                  <span>0</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="national-average">
+              <h4>National Average</h4>
+              <div class="average-stats">
+                <div class="average-row">
+                  <span>Vehicle</span>
+                  <span>Driver</span>
+                  <span>Hazmat</span>
+                  <span>IEP</span>
+                </div>
+                <div class="average-row">
+                  <span>23.36%</span>
+                  <span>6.49%</span>
+                  <span>4.44%</span>
+                  <span>N/A</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Safety Section -->
+      <section class="safety">
+        <h3>Safety</h3>
+        <div class="safety-grid">
+          <div class="safety-card">
+            <h4>Safety</h4>
+            <div class="safety-details">
+              <div class="safety-row">
+                <span>Safety Ratings:</span>
+                <span>Satisfactory</span>
+              </div>
+              <div class="safety-row">
+                <span>Ratings Date:</span>
+                <span>04/23/2024</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="safety-card">
+            <h4>MCS-150 Most Recent</h4>
+            <div class="safety-details">
+              <div class="safety-row">
+                <span>Date:</span>
+                <span>04/23/2024</span>
+              </div>
+              <div class="safety-row">
+                <span>Mileage:</span>
+                <span>MCS-150 Mileage</span>
+              </div>
+              <div class="safety-row">
+                <span>MCS-150 Miles:</span>
+                <span>48,750</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="safety-card">
+            <h4>Latest Review</h4>
+            <div class="safety-details">
+              <div class="safety-row">
+                <span>Review Type:</span>
+                <span>Safety Review</span>
+              </div>
+              <div class="safety-row">
+                <span>Review Date:</span>
+                <span>04/23/2024</span>
+              </div>
+              <div class="safety-row">
+                <span>Document:</span>
+              </div>
+              <div class="safety-row">
+                <span>Reported Vios:</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CARB Compliance -->
+      <section class="carb-compliance">
+        <h3>California Air Resources Board (CARB) Compliance</h3>
+        <div class="carb-grid">
+          <div class="carb-item">
+            <span>Truck and Bus Check:</span>
+            <span>All vehicles comply for carrier</span>
+          </div>
+          <div class="carb-item">
+            <span>Truck and Bus Check:</span>
+            <span>Single equipment vehicle has following exemption by CARB</span>
+          </div>
+          <div class="carb-item">
+            <span>CARB TRU Verified:</span>
+            <span>All vehicles for carrier are CARB TRU OK</span>
+          </div>
+          <div class="carb-item">
+            <span>Periodic Smoke Inspection Unit (PSI) or Similar:</span>
+            <span>Single equipment vehicle</span>
+          </div>
+          <div class="carb-item">
+            <span>Most Recent Applicable Template:</span>
+            <span>Copy 6 links to your Advancement</span>
+          </div>
+          <div class="carb-item">
+            <span>Eligible CARB TRU:</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fleet Section -->
+      <section class="fleet">
+        <h3>Fleet</h3>
+        
+        <div class="drivers-section">
+          <h4>Drivers</h4>
+          <div class="drivers-grid">
+            <div class="driver-category">
+              <h5>Drivers</h5>
+              <div class="driver-stats">
+                <div class="stat-item">
+                  <span>Total Drivers:</span>
+                  <span class="stat-number">02</span>
+                </div>
+                <div class="stat-item">
+                  <span>CDL Employed Drivers:</span>
+                  <span class="stat-number">00</span>
+                </div>
+                <div class="stat-item">
+                  <span>Monthly Average License Drivers:</span>
+                  <span class="stat-number">00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="driver-category">
+              <h5>Interstate</h5>
+              <div class="driver-stats">
+                <div class="stat-item">
+                  <span>Drivers:</span>
+                  <span class="stat-number">02</span>
+                </div>
+                <div class="stat-item">
+                  <span>Interstate + 100 Miles:</span>
+                  <span class="stat-number">00</span>
+                </div>
+                <div class="stat-item">
+                  <span>Interstate + 100 Miles:</span>
+                  <span class="stat-number">02</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="driver-category">
+              <h5>Intrastate</h5>
+              <div class="driver-stats">
+                <div class="stat-item">
+                  <span>Drivers:</span>
+                  <span class="stat-number">00</span>
+                </div>
+                <div class="stat-item">
+                  <span>Intrastate + 100 Miles:</span>
+                  <span class="stat-number">00</span>
+                </div>
+                <div class="stat-item">
+                  <span>Intrastate + 100 Miles:</span>
+                  <span class="stat-number">00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="equipment-section">
+          <h4>Equipment</h4>
+          <div class="equipment-grid">
+            <div class="equipment-category">
+              <h5>Fleet Summary</h5>
+              <div class="equipment-stats">
+                <div class="stat-item">
+                  <span>Next Gen:</span>
+                  <span class="stat-number">02</span>
+                </div>
+                <div class="stat-item">
+                  <span>Power Units:</span>
+                  <span class="stat-number">00</span>
+                </div>
+                <div class="stat-item">
+                  <span>Total Trucks:</span>
+                  <span class="stat-number">00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="equipment-category">
+              <h5>Owned</h5>
+              <div class="equipment-stats">
+                <div class="stat-item">
+                  <span>Tractors:</span>
+                  <span class="stat-number">01</span>
+                </div>
+                <div class="stat-item">
+                  <span>Trucks:</span>
+                  <span class="stat-number">01</span>
+                </div>
+                <div class="stat-item">
+                  <span>Trailers:</span>
+                  <span class="stat-number">01</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="equipment-category">
+              <h5>Term Leased</h5>
+              <div class="equipment-stats">
+                <div class="stat-item">
+                  <span>Tractors:</span>
+                  <span class="stat-number">00</span>
+                </div>
+                <div class="stat-item">
+                  <span>Trucks:</span>
+                  <span class="stat-number">00</span>
+                </div>
+                <div class="stat-item">
+                  <span>Trailers:</span>
+                  <span class="stat-number">01</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="equipment-category">
+              <h5>Trip Leased</h5>
+              <div class="equipment-stats">
+                <div class="stat-item">
+                  <span>Tractors:</span>
+                  <span class="stat-number">00</span>
+                </div>
+                <div class="stat-item">
+                  <span>Trucks:</span>
+                  <span class="stat-number">01</span>
+                </div>
+                <div class="stat-item">
+                  <span>Trailers:</span>
+                  <span class="stat-number">00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
